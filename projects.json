@@ -54,5 +54,13 @@
     "image": "https://projects.giovannilamarmora.com/andrea-rausa/assets/images/logo/andrea-logo.png",
     "url": "./andrea-rausa/",
     "tags": ["Web Design", "Personal", "Portfolio"]
+  },
+  {
+    "title": "PCrig",
+    "category": "WebSite",
+    "description": "Complete redesign of PCrig Desio's website: custom gaming PC & workstation e-commerce with interactive filters, checkout flow, Powered by MSI showcase, and a live repair & assembly lab management portal.",
+    "image": "https://projects.giovannilamarmora.com/pcrig/assets/original/logo.png",
+    "url": "./pcrig/",
+    "tags": ["Web Design", "E-Commerce", "Lab Management", "Responsive"]
   }
 ]

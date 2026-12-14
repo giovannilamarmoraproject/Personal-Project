@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PCrig Desio — PC Gaming Su Misura, Workstation e Riparazioni</title>
+  <meta name="description" content="PCrig è il negozio di PC gaming a Desio (Via Villani 4): computer assemblati su misura, workstation, riparazioni in laboratorio e oltre 20 anni di esperienza." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Vai al contenuto principale</a>
+
+  <!-- Header Uniforme (6 voci pulite, zero wrap) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="PCrig Home">
+        <img src="assets/original/logo.png" alt="PCrig Logo" class="brand-logo-img" />
+        <span class="brand-location">Desio (MB)<br />Via Villani 4</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigazione principale">
+        <a href="index.html" class="nav-link is-active">Azienda</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="msi.html" class="nav-link">MSI</a>
+        <a href="preventivi.html" class="nav-link">Preventivi</a>
+        <a href="finanziamenti.html" class="nav-link">Finanziamenti</a>
+        <a href="servizi.html" class="nav-link">Assistenza</a>
+        <a href="news.html" class="nav-link">News</a>
+        <a href="contatti.html" class="nav-link">Contatti</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/393534612106" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm header-cta">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.88 11.88 0 0 0 5.78 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42zM12.06 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.26c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.45 9.88-9.91 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+          WhatsApp
+        </a>
+        <button type="button" class="icon-btn" data-open-cart aria-label="Apri carrello">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="cart-badge" data-cart-badge data-count="0">0</span>
+        </button>
+        <button type="button" class="icon-btn mobile-menu-btn" data-open-mobile-menu aria-label="Apri menu completo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. HERO FULL-WIDTH CINEMATICA (BANNER ORIGINALI PCRIG + TESTO AL CENTRO-DESTRA) -->
+    <section id="top" class="hero-banner">
+      <div class="hero-banner-bg">
+        <img id="hero-banner-img" src="assets/original/hero-gaming.jpg" alt="PC Gaming RTX Serie 50 PCrig Desio" fetchpriority="high" />
+        <div class="hero-banner-scrim" aria-hidden="true"></div>
+      </div>
+
+      <button type="button" class="hero-arrow hero-arrow--prev" id="hero-prev" aria-label="Slide precedente">‹</button>
+      <button type="button" class="hero-arrow hero-arrow--next" id="hero-next" aria-label="Slide successiva">›</button>
+
+      <div class="container hero-banner-inner">
+        <div class="hero-banner-content">
+          <div class="hero-badges">
+            <span class="badge badge--success" data-open-status><span class="pulse-dot"></span> Verifica orario...</span>
+            <a href="#recensioni" class="badge badge--google">
+              <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.55-.2-2.27H12v4.3h6.45a5.52 5.52 0 0 1-2.39 3.62v3h3.87c2.26-2.08 3.56-5.15 3.56-8.65z"/>
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.87-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.29v3.1A12 12 0 0 0 12 24z"/>
+                <path fill="#FBBC05" d="M5.28 14.29A7.2 7.2 0 0 1 4.9 12c0-.79.14-1.56.38-2.29v-3.1H1.29A12 12 0 0 0 0 12c0 1.94.46 3.77 1.29 5.39l3.99-3.1z"/>
+                <path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.29 6.61l3.99 3.1c.95-2.84 3.6-4.96 6.72-4.96z"/>
+              </svg>
+              <span class="star-gold">★</span> 5.0 Google (74)
+            </a>
+          </div>
+
+          <h1>
+            PC Gaming &amp; Workstation <span class="text-gradient">su misura, a Desio.</span>
+          </h1>
+
+          <p class="lead">
+            Da oltre 20 anni assembliamo, testiamo e ripariamo computer nel nostro laboratorio in Brianza. Zero preassemblati opachi: scegliamo ogni componente con te e restiamo presenti anche dopo la consegna.
+          </p>
+
+          <div class="hero-actions">
+            <a href="shop.html" class="btn btn-primary">Esplora i 21 PC →</a>
+            <a href="preventivi.html" class="btn btn-secondary">Richiedi Preventivo</a>
+          </div>
+
+          <div class="hero-meta-row">
+            <span class="hero-meta-item"><strong>20+ anni</strong> in laboratorio</span>
+            <span class="hero-meta-item"><strong>Ritiro gratis</strong> a Desio</span>
+            <span class="hero-meta-item"><strong>3 rate</strong> o 12–48 mesi</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-dots" role="tablist" aria-label="Scegli sfondo vetrina">
+        <button type="button" class="hero-dot is-active" data-hero-dot="0" aria-label="PC Gaming"></button>
+        <button type="button" class="hero-dot" data-hero-dot="1" aria-label="PC Liquid"></button>
+        <button type="button" class="hero-dot" data-hero-dot="2" aria-label="Workstation"></button>
+      </div>
+    </section>
+
+    <!-- 2. COSA FACCIAMO — 3 CARD SEMPLICI & ACCATTIVANTI -->
+    <section id="chi-siamo" class="section" style="padding-top:36px; padding-bottom:44px;">
+      <div class="container">
+        <div class="feature-trio">
+          <article class="trio-card reveal">
+            <div>
+              <div class="trio-card-top">
+                <div class="pillar-icon" style="margin:0;" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                </div>
+                <span class="badge">21 Configurazioni</span>
+              </div>
+              <h3 style="margin-top:14px;">PC Assemblati &amp; Su Misura</h3>
+              <p>PC Gaming, Liquid, Workstation 3D e Custom Loop progettati componente per componente per durare nel tempo.</p>
+            </div>
+            <div class="trio-card-links">
+              <a href="shop.html">Vai allo Shop →</a>
+              <a href="preventivi.html" style="color:var(--text-secondary);">Preventivo Custom</a>
+            </div>
+          </article>
+
+          <article class="trio-card trio-card--msi reveal">
+            <div>
+              <div class="trio-card-top">
+                <img src="assets/original/msi/logo-pbm.png" alt="Powered by MSI" style="height:26px; width:auto; object-fit:contain;" />
+                <span class="badge badge--accent">Partner Ufficiale</span>
+              </div>
+              <h3 style="margin-top:14px;">Collezione Powered by MSI</h3>
+              <p>6 build certificate con componenti MSI coordinati (Jinbe, Luffy, Zoro, Usopp, Sanji, Nami) e gestione MSI Center.</p>
+            </div>
+            <div class="trio-card-links">
+              <a href="msi.html">Scopri i PC MSI →</a>
+            </div>
+          </article>
+
+          <article class="trio-card reveal">
+            <div>
+              <div class="trio-card-top">
+                <div class="pillar-icon pillar-icon--cyan" style="margin:0;" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </div>
+                <span class="badge badge--cyan">Desio &amp; Remoto</span>
+              </div>
+              <h3 style="margin-top:14px;">Riparazioni, Upgrade &amp; Rate</h3>
+              <p>Assistenza fissi e notebook in laboratorio, upgrade GPU/SSD e pagamenti comodi in 3 rate PayPal o 12–48 mesi.</p>
+            </div>
+            <div class="trio-card-links">
+              <a href="servizi.html">Assistenza →</a>
+              <a href="finanziamenti.html" style="color:var(--text-secondary);">Calcola Rata</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CHI È PCRIG — SEZIONE EDITORIALE A TUTTA LARGHEZZA (PRIMA DELLA SEDE, SENZA CARD) -->
+    <section id="chi-siamo-storia" class="section section-band--editorial">
+      <div class="container">
+        <div class="editorial-prose reveal" style="max-width:none;">
+          <div>
+            <span class="eyebrow">PCrig • Desio (MB)</span>
+            <h2 style="margin-top:8px;">PCrig: Perché Scegliere i nostri PC Gaming</h2>
+          </div>
+
+          <p>
+            PCrig è il sito web specializzato in PC gaming che vende computer da gaming assemblati direttamente da noi: che tu sia uno streamer oppure un giocatore di videogame, se hai bisogno di computer potenti e performanti per le tue partite, noi siamo qui per te. Ci occupiamo di computer da più di 20 anni e siamo anche appassionati di gaming e computer molto potenti e performanti: se anche tu sei un PC gamer come noi, vieni a vedere i nostri assemblati dal vivo.
+          </p>
+
+          <p>
+            <strong>Non solo online:</strong> PCrig è anche il tuo negozio di PC gaming a Desio dove vedere dal vivo le configurazioni più performanti e scegliere quella giusta per te. Il PC da gaming deve essere assemblato sulla base delle richieste e delle necessità del cliente: uno streamer ha delle esigenze, un gamer professionista ne ha altre e chi utilizza il PC per ufficio ne ha altre diverse. Noi siamo qui: qualsiasi sia la vostra esigenza, siamo pronti a crearvi un computer su misura.
+          </p>
+
+          <div class="legal-block">
+            <h3 style="font-size:1.35rem; margin-bottom:10px;">PC Gaming Desio 2026: Configurazioni e Vendita dei Migliori PC da Gamer</h3>
+            <p>
+              Il mondo del PC gaming online ha rivoluzionato il modo di acquistare e configurare sistemi gaming, offrendo un’esperienza d’acquisto completa e personalizzata direttamente dal comfort di casa propria. L’online PC gaming market presenta oggi una vasta gamma di opzioni, dai sistemi preassemblati ai configuratori avanzati che permettono di creare il setup perfetto per ogni esigenza e budget. I migliori negozi PC gaming del web si distinguono per la qualità del servizio clienti, la varietà del catalogo, le garanzie offerte e la competenza tecnica del personale specializzato nel settore gaming.
+            </p>
+            <p style="margin-top:12px;">
+              Le configurazioni PC gaming online moderne permettono di selezionare ogni singolo componente attraverso interfacce intuitive che verificano automaticamente la compatibilità hardware e ottimizzano le prestazioni in base all’utilizzo previsto. Un PC da gamer contemporaneo deve bilanciare perfettamente prestazioni, estetica e rapporto qualità-prezzo, integrando componenti di ultima generazione come processori multi-core, schede grafiche RTX di nuova generazione, memorie DDR5 ad alta velocità e sistemi di raffreddamento avanzati.
+            </p>
+            <p style="margin-top:12px;">
+              La vendita PC online ha democratizzato l’accesso a configurazioni gaming professionali, offrendo prezzi competitivi, promozioni esclusive e servizi aggiuntivi come assemblaggio professionale, test pre-consegna e supporto post-vendita specializzato. Gli e-commerce specializzati in gaming forniscono inoltre configurazioni preottimizzate per specifici titoli o tipologie di gioco, consulenza personalizzata tramite chat o videochiamata, e sistemi di pagamento flessibili che rendono accessibili anche le configurazioni più performanti attraverso soluzioni rateali vantaggiose.
+            </p>
+          </div>
+
+          <div class="legal-block">
+            <h3 style="font-size:1.35rem; margin-bottom:10px;">PC Gaming 2026: Shop e Vendita Gaming Rig Assemblati su Misura</h3>
+            <p>
+              Quando si parla di PC gaming e di PC su misura, la differenza tra un’esperienza mediocre e una straordinaria si gioca tutta nella qualità della configurazione e nella competenza di chi la assembla. Il mercato è pieno di soluzioni preconfezionate che promettono molto e spesso deludono: hardware di fascia bassa mascherato da prodotto premium, componenti incompatibili tra loro, dissipazione insufficiente che porta il sistema al limite in poche ore di gioco intenso. PCrig nasce esattamente per rispondere a questo problema, offrendo a ogni cliente una macchina pensata, progettata e assemblata su misura, componente per componente, in base alle sue reali esigenze e al suo budget.
+            </p>
+            <p style="margin-top:12px;">
+              Il mondo del PC gaming è in continua evoluzione: nuovi titoli sempre più esigenti, risoluzioni che crescono, frame rate che diventano lo standard competitivo per i giocatori più seri. Un PC su misura costruito da PCrig segue questa evoluzione con te, perché non viene progettato solo per oggi, ma con un occhio già puntato al domani. Scegliamo processori con margine di crescita, schede madri che supportano aggiornamenti futuri, alimentatori certificati e sovradimensionati per garantire stabilità anche quando aggiungi componenti nel tempo.
+            </p>
+            <blockquote class="editorial-quote" style="margin-top:16px;">
+              “Ogni build è il risultato di un dialogo con il cliente: ascoltiamo, consigliamo e poi costruiamo.”
+            </blockquote>
+            <p style="margin-top:14px;">
+              Ma PCrig non è solo sinonimo di PC gaming. Le nostre configurazioni su misura abbracciano anche il mondo della produzione creativa — dal montaggio video al rendering 3D, dalla grafica professionale alla musica digitale — e quello del lavoro da casa, dove potenza e silenziosità devono coesistere. Qualunque sia il tuo utilizzo, il nostro team di tecnici esperti è in grado di identificare la combinazione ideale di CPU, GPU, RAM, storage e raffreddamento per massimizzare le prestazioni nel tuo specifico caso d’uso, senza sprechi e senza compromessi inutili.
+            </p>
+            <p style="margin-top:12px;">
+              Scegliere PCrig significa anche affidarsi a un servizio post-vendita serio e presente. Ogni PC su misura che esce dal nostro laboratorio è testato, stabilizzato e pronto all’uso. In caso di problemi, il nostro supporto tecnico è a disposizione per guidarti, non per lasciarti solo davanti a uno schermo blu.
+            </p>
+            <p style="margin-top:12px;">
+              Crediamo che la relazione con il cliente non finisca al momento della consegna, ma continui nel tempo, perché un PC è un investimento e merita di essere seguito con la stessa cura con cui è stato costruito. Con PCrig non acquisti semplicemente un computer: entri a far parte di una community di appassionati che mettono la qualità al primo posto.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. DOVE SIAMO, ORARI & GOOGLE MAPS -->
+    <section id="dove-siamo" class="section">
+      <div class="container">
+        <div class="section-header section-header--row reveal">
+          <div>
+            <span class="eyebrow">Sede &amp; Orari</span>
+            <h2>Via F. Villani 4, Desio (MB)</h2>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=PCrig+Via+Villani+4+Desio+MB" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+            Verifica Orari &amp; Indicazioni su Google Maps ↗
+          </a>
+        </div>
+
+        <div class="location-grid">
+          <div class="card hours-card reveal">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+              <h3>Orari di Apertura</h3>
+              <span class="badge badge--success" data-open-status><span class="pulse-dot"></span> Verifica orario...</span>
+            </div>
+
+            <ul class="hours-list" id="hours-list" aria-label="Orari settimanali di apertura"></ul>
+
+            <div class="contact-quick-row">
+              <a href="tel:+393534612106" class="contact-chip">
+                <span>📞</span>
+                <div>
+                  <small>Telefono</small>
+                  <strong>+39 353 461 2106</strong>
+                </div>
+              </a>
+              <a href="https://wa.me/393534612106?text=Ciao%20PCrig!%20Vorrei%20informazioni." target="_blank" rel="noopener" class="contact-chip">
+                <span style="color:#22c55e; display:inline-flex;" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.88 11.88 0 0 0 5.78 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42zM12.06 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.26c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.45 9.88-9.91 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+                </span>
+                <div>
+                  <small>WhatsApp</small>
+                  <strong>Scrivici ora</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-frame-wrap reveal">
+            <iframe
+              title="Google Maps — PCrig Via Villani 4, Desio (MB)"
+              src="https://maps.google.com/maps?q=PCrig,+Via+F.+Villani+4,+20832+Desio+MB&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+            <div class="map-footer-bar">
+              <div>
+                <strong style="display:block; font-size:0.9rem;">PCrig — Via F. Villani 4, Desio</strong>
+                <span style="font-size:0.78rem; color:var(--text-secondary);">Monza, Lissone, Cesano Maderno, Nova Milanese</span>
+              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=PCrig+Via+Villani+4+Desio+MB" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                Google Maps ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RECENSIONI GOOGLE -->
+    <section id="recensioni" class="section section-band">
+      <div class="container">
+        <div class="reviews-summary-bar reveal">
+          <div class="google-rating-box">
+            <span class="google-brand-badge" aria-label="Recensioni Google">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.55-.2-2.27H12v4.3h6.45a5.52 5.52 0 0 1-2.39 3.62v3h3.87c2.26-2.08 3.56-5.15 3.56-8.65z"/>
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.87-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.29v3.1A12 12 0 0 0 12 24z"/>
+                <path fill="#FBBC05" d="M5.28 14.29A7.2 7.2 0 0 1 4.9 12c0-.79.14-1.56.38-2.29v-3.1H1.29A12 12 0 0 0 0 12c0 1.94.46 3.77 1.29 5.39l3.99-3.1z"/>
+                <path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.29 6.61l3.99 3.1c.95-2.84 3.6-4.96 6.72-4.96z"/>
+              </svg>
+              Recensioni Google
+            </span>
+            <span class="google-score">5.0</span>
+            <div>
+              <div class="stars" aria-label="5 stelle su 5">★★★★★</div>
+              <div style="font-size:0.84rem; color:var(--text-secondary);">
+                <strong style="color:#fff;">ECCELLENTE</strong> • 74 recensioni su Google Maps
+              </div>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=PCrig+Via+Villani+4+Desio+MB" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+            Vedi tutte su Google Maps ↗
+          </a>
+        </div>
+
+        <div class="reviews-track reveal" id="reviews-track" aria-label="Recensioni clienti"></div>
+      </div>
+    </section>
+
+    <!-- 6. TOP BUILD REALI -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--row reveal">
+          <div>
+            <span class="eyebrow">In Pronta Configurazione</span>
+            <h2>I PC più scelti in negozio</h2>
+          </div>
+          <a href="shop.html" class="btn btn-primary btn-sm">Vedi tutti i 21 PC →</a>
+        </div>
+
+        <div class="grid-3 reveal" id="featured-products"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <img src="assets/original/logo.png" alt="PCrig" style="height:36px; width:auto; margin-bottom:10px;" />
+          <p style="color:var(--text-secondary); font-size:0.84rem;">
+            PC Gaming, Workstation e laboratorio riparazioni a Desio (MB).
+          </p>
+          <div class="social-links" style="margin-top:14px;" aria-label="Profili social PCrig">
+            <a href="https://www.facebook.com/pcrig.it/" target="_blank" rel="noopener" class="social-btn social-btn--fb" aria-label="Facebook PCrig"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/></svg></a>
+            <a href="https://www.instagram.com/pcrig_it/" target="_blank" rel="noopener" class="social-btn social-btn--ig" aria-label="Instagram PCrig"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="https://www.tiktok.com/@pcrig.it" target="_blank" rel="noopener" class="social-btn social-btn--tt" aria-label="TikTok PCrig"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg></a>
+            <a href="https://wa.me/393534612106" target="_blank" rel="noopener" class="social-btn social-btn--wa" aria-label="WhatsApp PCrig"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.88 11.88 0 0 0 5.78 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42zM12.06 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.26c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.45 9.88-9.91 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Acquisti &amp; Legale</h4>
+          <ul>
+            <li><a href="info-legali.html#condizioni-di-vendita">Condizioni di Vendita</a></li>
+            <li><a href="info-legali.html#metodi-di-pagamento">Metodi di Pagamento</a></li>
+            <li><a href="info-legali.html#spedizioni">Spedizioni e Consegna</a></li>
+            <li><a href="info-legali.html#diritto-di-recesso">Diritto di Recesso &amp; RMA</a></li>
+            <li><a href="finanziamenti.html">Finanziamenti 2026</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Catalogo</h4>
+          <ul>
+            <li><a href="shop.html?cat=gaming">PC Gaming</a></li>
+            <li><a href="shop.html?cat=liquid">PC Liquid</a></li>
+            <li><a href="msi.html">Powered by MSI</a></li>
+            <li><a href="shop.html?cat=workstation">Workstation</a></li>
+            <li><a href="shop.html?cat=notebook">Notebook Gaming</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contatti</h4>
+          <ul>
+            <li>Via F. Villani 4, 20832 Desio (MB)</li>
+            <li><a href="tel:+393534612106">Tel: +39 353 461 2106</a></li>
+            <li><a href="mailto:info@pcrig.it">info@pcrig.it</a></li>
+            <li><a href="news.html">News &amp; Guide Hardware</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 PCrig Desio • P.IVA 05631330965</span>
+        <div class="footer-legal-links">
+          <a href="info-legali.html#privacy-policy">Privacy Policy</a>
+          <a href="info-legali.html#cookie-policy">Cookie Policy</a>
+          <a href="info-legali.html#condizioni-di-vendita">Condizioni di Vendita</a>
+          <button type="button" data-open-cookie-banner>Gestisci Cookie</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation (Uniforme su tutte le pagine) -->
+  <nav class="mobile-bottom-nav" aria-label="Navigazione rapida mobile">
+    <a href="index.html" class="mobile-tab is-active">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Azienda</span>
+    </a>
+    <a href="shop.html" class="mobile-tab">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+      <span>Shop</span>
+    </a>
+    <a href="servizi.html" class="mobile-tab">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+      <span>Assistenza</span>
+    </a>
+    <button type="button" class="mobile-tab" data-open-cart>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      <span>Carrello</span>
+      <span class="cart-badge" data-cart-badge data-count="0">0</span>
+    </button>
+  </nav>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Area Manager Laboratorio — Gestione Riparazioni &amp; Assemblaggi | PCrig</title>
+  <meta name="description" content="Console gestionale laboratorio PCrig Desio: registrazione completa clienti, diagnostica hardware, creazione preventivi e notifiche dirette WhatsApp ed Email." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Vai alla console manager</a>
+
+  <!-- Header Uniforme -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="PCrig Home">
+        <img src="assets/original/logo.png" alt="PCrig Logo" class="brand-logo-img" />
+        <span class="brand-location">Desio (MB)<br />Area Manager Lab</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigazione principale">
+        <a href="index.html" class="nav-link">Azienda</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="msi.html" class="nav-link">MSI</a>
+        <a href="preventivi.html" class="nav-link">Preventivi</a>
+        <a href="finanziamenti.html" class="nav-link">Finanziamenti</a>
+        <a href="servizi.html" class="nav-link">Assistenza</a>
+        <a href="news.html" class="nav-link">News</a>
+        <a href="contatti.html" class="nav-link">Contatti</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="stato-pratica.html" class="btn btn-secondary btn-sm header-cta">Vista Cliente ↗</a>
+        <button type="button" class="icon-btn mobile-menu-btn" data-open-mobile-menu aria-label="Apri menu completo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" style="padding-top:28px;">
+      <div class="container container--wide" id="lab-manager-root">
+        <div class="section-header section-header--row">
+          <div>
+            <span class="eyebrow">Gestionale Interno • Demo Interattiva</span>
+            <h1>Console <span class="text-gradient">Laboratorio PCrig</span></h1>
+            <p class="lead">Gestisci l'accettazione clienti, aggiorna diagnostica e preventivi in tempo reale e invia notifiche dirette via WhatsApp o Email.</p>
+          </div>
+          <a href="stato-pratica.html" class="btn btn-secondary btn-sm">Apri Portale Cliente ↗</a>
+        </div>
+
+        <!-- Switch dedicato: Lavorazioni | Clienti & Storico | Nuova Pratica / Cliente -->
+        <div class="segmented-tabs segmented-tabs--3" role="tablist" aria-label="Sezioni Console Manager">
+          <button type="button" class="segmented-tab is-active" role="tab" aria-selected="true" data-mgr-tab="pratiche">
+            Lavorazioni
+          </button>
+          <button type="button" class="segmented-tab" role="tab" aria-selected="false" data-mgr-tab="clienti">
+            Clienti &amp; Storico
+          </button>
+          <button type="button" class="segmented-tab" role="tab" aria-selected="false" data-mgr-tab="registrazione">
+            + Nuova Pratica / Cliente
+          </button>
+        </div>
+
+        <!-- TAB 1: SCHERMATA DEDICATA LAVORAZIONI -> APRE IL DETTAGLIO -->
+        <div data-mgr-panel="pratiche" role="tabpanel">
+          <!-- Vista 1A: Elenco Completo Lavorazioni -->
+          <div id="mgr-tickets-overview" class="lab-stack">
+            <div class="lab-kpi-strip" id="mgr-kpi-strip"></div>
+
+            <div class="card" style="display:flex; flex-direction:column; gap:16px;">
+              <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+                <div>
+                  <h2 style="font-size:1.35rem;">Elenco Lavorazioni in Laboratorio</h2>
+                  <p style="font-size:0.86rem; margin-top:2px;">Clicca su una pratica per aprire la schermata completa di diagnostica, preventivo e notifiche.</p>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm" data-mgr-tab="registrazione">+ Nuova Lavorazione</button>
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;">
+                <input type="search" id="mgr-search-tickets" class="input-control" placeholder="Cerca per codice pratica, nome cliente o dispositivo..." style="flex:1; min-width:240px; max-width:460px;" />
+                <div style="display:flex; flex-wrap:wrap; gap:6px;">
+                  <button type="button" class="filter-pill is-active" data-ticket-filter="all">Tutte</button>
+                  <button type="button" class="filter-pill" data-ticket-filter="active">PC in Lab</button>
+                  <button type="button" class="filter-pill" data-ticket-filter="quote">Attesa Preventivo</button>
+                  <button type="button" class="filter-pill" data-ticket-filter="ready">Pronte al Ritiro</button>
+                  <button type="button" class="filter-pill" data-ticket-filter="done">Consegnate</button>
+                </div>
+              </div>
+
+              <div class="lab-table-list" id="manager-ticket-list"></div>
+            </div>
+          </div>
+
+          <!-- Vista 1B: Dettaglio Singola Lavorazione -->
+          <div id="mgr-ticket-detail-view" hidden>
+            <div style="margin-bottom:14px;">
+              <button type="button" id="mgr-back-to-tickets" class="btn btn-secondary btn-sm">← Torna a tutte le Lavorazioni</button>
+            </div>
+            <div id="manager-ticket-detail"></div>
+          </div>
+        </div>
+
+        <!-- TAB 2: SCHERMATA DEDICATA ARCHIVIO CLIENTI -> APRE DETTAGLIO & MODIFICA CLIENTE -->
+        <div data-mgr-panel="clienti" role="tabpanel" hidden>
+          <!-- Vista 2A: Elenco Completo Clienti -->
+          <div id="mgr-customers-overview" class="card lab-stack">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+              <div>
+                <h2 style="font-size:1.35rem;">Archivio Clienti PCrig</h2>
+                <p style="font-size:0.86rem; margin-top:2px;">Apri la scheda di un cliente per visualizzare o modificare l'anagrafica e consultare lo storico completo degli interventi.</p>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" id="mgr-new-customer-btn">+ Nuovo Cliente</button>
+            </div>
+
+            <input type="search" id="mgr-search-customers" class="input-control" placeholder="Cerca cliente per nome, telefono, email, città o codice fiscale..." style="max-width:480px;" />
+            <div class="lab-table-list" id="manager-customer-list"></div>
+          </div>
+
+          <!-- Vista 2B: Dettaglio Cliente, Modifica Info & Storico -->
+          <div id="mgr-customer-detail-view" hidden>
+            <div style="margin-bottom:14px;">
+              <button type="button" id="mgr-back-to-customers" class="btn btn-secondary btn-sm">← Torna all'Archivio Clienti</button>
+            </div>
+            <div id="manager-customer-detail"></div>
+          </div>
+        </div>
+
+        <!-- TAB 3: NUOVA PRATICA (NUOVO CLIENTE OPPURE PRE-SELEZIONATO DA ARCHIVIO CLIENTI) -->
+        <div data-mgr-panel="registrazione" role="tabpanel" hidden>
+          <div class="card form-card">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:14px;">
+              <div>
+                <span class="badge badge--cyan" id="reg-header-badge">Accettazione Nuovo Cliente</span>
+                <h2 id="reg-header-title" style="margin-top:8px; font-size:1.55rem;">Registra Nuovo Cliente &amp; Apri Pratica</h2>
+                <p id="reg-header-desc" style="margin-top:4px; font-size:0.9rem;">Compila l'anagrafica del nuovo cliente e i dettagli del dispositivo. Per clienti già registrati, cercali in <strong>Clienti &amp; Storico</strong> e clicca <em>+ Nuova Pratica</em> dalla loro scheda.</p>
+              </div>
+              <button type="button" id="mgr-go-customers-btn" class="btn btn-secondary btn-sm">🔍 Cerca Cliente Esistente</button>
+            </div>
+
+            <form id="new-ticket-form" class="form-grid" style="gap:20px;">
+              <!-- Blocco 1A: Banner Cliente Pre-selezionato (visibile SOLO se arrivato da "Clienti & Storico -> + Nuova Pratica") -->
+              <div id="reg-existing-block" class="legal-block" style="padding-top:14px;" hidden>
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:12px;">
+                  <h3>1. Cliente Selezionato dall'Archivio</h3>
+                  <button type="button" id="mgr-clear-selected-cust" class="btn btn-secondary btn-sm">✕ Cambia / Registra Nuovo Cliente</button>
+                </div>
+                <input type="hidden" id="nt-existing-customer" name="existingCustomerId" value="" />
+                <div id="reg-existing-preview" class="card" style="padding:16px 18px; background:rgba(34,211,238,0.06); border-color:rgba(34,211,238,0.35);"></div>
+              </div>
+
+              <!-- Blocco 1B: Dati Anagrafici Nuovo Cliente (visibile di default) -->
+              <div id="reg-new-block" class="legal-block" style="padding-top:14px;">
+                <h3 style="margin-bottom:12px;">1. Dati Anagrafici Nuovo Cliente</h3>
+                <div class="form-grid form-grid--3">
+                  <div class="form-group">
+                    <label for="nt-name">Nome e Cognome *</label>
+                    <input id="nt-name" name="name" type="text" class="input-control" placeholder="Es. Giulia Conti" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="nt-fiscal">Codice Fiscale o P.IVA</label>
+                    <input id="nt-fiscal" name="fiscal" type="text" class="input-control" placeholder="Es. CNTGLI92A41F205X" />
+                  </div>
+                  <div class="form-group">
+                    <label for="nt-phone">Telefono / WhatsApp *</label>
+                    <input id="nt-phone" name="phone" type="tel" class="input-control" placeholder="Es. 333 1234567" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="nt-email">Indirizzo Email *</label>
+                    <input id="nt-email" name="email" type="email" class="input-control" placeholder="Es. giulia.conti@email.it" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="nt-address">Indirizzo di Residenza</label>
+                    <input id="nt-address" name="address" type="text" class="input-control" placeholder="Es. Via Garibaldi 12" />
+                  </div>
+                  <div class="form-group">
+                    <label for="nt-city">Città / Provincia</label>
+                    <input id="nt-city" name="city" type="text" class="input-control" placeholder="Es. Desio (MB)" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Blocco 2: Dettagli Dispositivo & Intervento -->
+              <div class="legal-block">
+                <h3 style="margin-bottom:12px;">2. Dispositivo &amp; Tipo Pratica</h3>
+                <div class="form-grid form-grid--3">
+                  <div class="form-group">
+                    <label for="nt-type">Tipo Pratica *</label>
+                    <select id="nt-type" name="type" class="select-control">
+                      <option value="Riparazione">Riparazione / Assistenza Tecnica</option>
+                      <option value="Assemblaggio">Assemblaggio PC Su Misura</option>
+                      <option value="Upgrade">Upgrade Hardware / Pulizia</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="nt-device">Modello Dispositivo / Build *</label>
+                    <input id="nt-device" name="device" type="text" class="input-control" placeholder="Es. PC Gaming RTX 5070 / ASUS ROG G16" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="nt-serial">Numero di Serie (opzionale)</label>
+                    <input id="nt-serial" name="serial" type="text" class="input-control" placeholder="Es. SN-948271-IT" />
+                  </div>
+                  <div class="form-group">
+                    <label for="nt-accessories">Accessori Consegnati</label>
+                    <input id="nt-accessories" name="accessories" type="text" class="input-control" placeholder="Es. Solo tower / Alimentatore notebook + borsa" />
+                  </div>
+                  <div class="form-group">
+                    <label for="nt-pin">PIN / Password accesso OS (opzionale)</label>
+                    <input id="nt-pin" name="pin" type="text" class="input-control" placeholder="Per test software post-riparazione" />
+                  </div>
+                  <div class="form-group">
+                    <label for="nt-eta">Consegna Stimata (opzionale)</label>
+                    <input id="nt-eta" name="eta" type="text" class="input-control" placeholder="Es. 2–3 giorni lavorativi" />
+                  </div>
+                </div>
+
+                <div class="form-group" style="margin-top:12px;">
+                  <label for="nt-issue">Descrizione dettagliata problema o richiesta di assemblaggio *</label>
+                  <textarea id="nt-issue" name="issue" rows="3" class="textarea-control" placeholder="Descrivi i sintomi riscontrati dal cliente oppure i componenti richiesti per il nuovo assemblaggio..." required></textarea>
+                </div>
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+                <label class="filter-toggle-check">
+                  <input type="checkbox" required checked />
+                  <span>Cliente informato sul trattamento dati (GDPR) e autorizzazione diagnostica in laboratorio</span>
+                </label>
+                <button type="submit" class="btn btn-primary">+ Apri Pratica in Laboratorio →</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Uniforme -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>© 2026 PCrig Desio — Area Manager Laboratorio (Demo) • P.IVA 05631330965</span>
+        <div class="footer-legal-links">
+          <a href="index.html">Torna al Sito</a>
+          <a href="stato-pratica.html">Portale Cliente</a>
+          <a href="info-legali.html#privacy-policy">Privacy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Navigazione rapida mobile">
+    <a href="index.html" class="mobile-tab">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Azienda</span>
+    </a>
+    <a href="shop.html" class="mobile-tab">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+      <span>Shop</span>
+    </a>
+    <a href="stato-pratica.html" class="mobile-tab">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+      <span>Tracking</span>
+    </a>
+    <button type="button" class="mobile-tab" data-open-cart>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      <span>Carrello</span>
+      <span class="cart-badge" data-cart-badge data-count="0">0</span>
+    </button>
+  </nav>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/app.js"></script>
+  <script src="scripts/lab.js"></script>
+</body>
+</html>
