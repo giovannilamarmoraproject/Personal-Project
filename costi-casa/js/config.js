@@ -1,10 +1,10 @@
 /**
  * ============================================================================== 
- * CONFIGURAZIONI & STATO GLOBALE APPLICAZIONE (v2.0.0)
+ * CONFIGURAZIONI & STATO GLOBALE APPLICAZIONE (v2.0.1)
  * ============================================================================== 
  */
 
-const APP_VERSION = "2.0.0";
+const APP_VERSION = "2.0.1";
 
 // Formattatore di valuta per la lingua italiana (€)
 const formatter = new Intl.NumberFormat("it-IT", {

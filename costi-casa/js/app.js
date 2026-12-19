@@ -1,6 +1,6 @@
 /**
  * ============================================================================== 
- * APPLICATION ENTRY POINT, AGGREGATORE VISTE & AVVIO PWA (v2.0.0)
+ * APPLICATION ENTRY POINT, AGGREGATORE VISTE & AVVIO PWA (v2.0.1)
  * ============================================================================== 
  */
 

@@ -290,7 +290,7 @@ function calculateMortgage() {
     let netSavings = 0;
     if (appData.savingsMonitor) {
       const sm = calculateSavingsMetrics(u.id);
-      if (sm && sm.isConfigured && sm.risparmioNetto > 0) {
+      if (sm && sm.isConfigured && sm.risparmioNetto) {
         netSavings = sm.risparmioNetto;
       }
     }
@@ -475,11 +475,21 @@ function calculateMortgage() {
     }
 
     // Arrotondamento per eccesso ai 1000€ per simulare l'erogazione bancaria standard
+    const isSingoloIntero =
+      modalita === "singolo" &&
+      (document.getElementById("mutuo-singolo-intero")?.checked || false);
     appData.settings.users.forEach((u) => {
       if (userMutuo[u.id] > 0) {
-        userMutuo[u.id] = Math.ceil(userMutuo[u.id] / 1000) * 1000;
-        let quotaProgettoU = totaleProgetto * (u.share / totaleQuote);
-        userAnticipo[u.id] = Math.max(0, quotaProgettoU - userMutuo[u.id]);
+        let roundedMutuo = Math.ceil(userMutuo[u.id] / 1000) * 1000;
+        if (costoCasaImmobile > 0 && roundedMutuo > costoCasaImmobile) {
+          roundedMutuo =
+            Math.floor(costoCasaImmobile / 1000) * 1000 || costoCasaImmobile;
+        }
+        userMutuo[u.id] = roundedMutuo;
+        let quotaBaseU = isSingoloIntero
+          ? totaleProgetto
+          : totaleProgetto * (u.share / totaleQuote);
+        userAnticipo[u.id] = Math.max(0, quotaBaseU - userMutuo[u.id]);
       }
     });
   }
